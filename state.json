@@ -4,7 +4,9 @@
   "seatwatch": true,
   "health_off": false,
   "announced": "20261202",
-  "zero_slots": [],
+  "zero_slots": [
+    "id:1119984"
+  ],
   "slot_ids": {
     "극장판 치이카와: 인어 섬의 비밀|10 관|12:35~14:21": "1119984",
     "내일의 민재|8 관|19:30~21:16": "1120020",
@@ -49,5 +51,5 @@
   "ack_date": null,
   "ack_count": 0,
   "trace_until": null,
-  "updated_at": "2026-11-29 14:37:41 KST"
+  "updated_at": "2026-11-29 14:51:29 KST"
 }
