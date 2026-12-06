@@ -3,17 +3,17 @@
   "run_id": "47694355510",
   "run_event": "workflow_dispatch",
   "started": "2026-12-07 04:55:30",
-  "last_seen": "2026-12-07 06:54:58",
-  "checks": 679,
+  "last_seen": "2026-12-07 06:56:00",
+  "checks": 685,
   "gap_at_start_sec": 9,
   "prev_run": "47681966992",
   "relay": {
-    "requested_at": null,
-    "ok": null,
-    "tries": 0
+    "requested_at": "2026-12-07 06:55:31",
+    "ok": false,
+    "tries": 1
   },
   "error_count": 0,
   "last_error": null,
   "stage": "다음 조회 대기",
-  "stage_idle_sec": 9
+  "stage_idle_sec": 5
 }
