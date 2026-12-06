@@ -3,8 +3,8 @@
   "run_id": "47656977861",
   "run_event": "workflow_dispatch",
   "started": "2026-12-06 22:47:23",
-  "last_seen": "2026-12-06 22:52:34",
-  "checks": 30,
+  "last_seen": "2026-12-06 22:53:36",
+  "checks": 36,
   "gap_at_start_sec": 10,
   "prev_run": "47645591149",
   "relay": {
@@ -14,6 +14,6 @@
   },
   "error_count": 0,
   "last_error": null,
-  "stage": "다음 조회 대기",
-  "stage_idle_sec": 1
+  "stage": "목록 조회",
+  "stage_idle_sec": 0
 }
