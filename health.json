@@ -3,17 +3,17 @@
   "run_id": "48768178498",
   "run_event": "schedule",
   "started": "2026-12-11 19:55:30",
-  "last_seen": "2026-12-11 21:54:44",
-  "checks": 675,
+  "last_seen": "2026-12-11 21:55:45",
+  "checks": 680,
   "gap_at_start_sec": 9,
   "prev_run": "48756126807",
   "relay": {
-    "requested_at": null,
-    "ok": null,
-    "tries": 0
+    "requested_at": "2026-12-11 21:55:32",
+    "ok": true,
+    "tries": 1
   },
   "error_count": 0,
   "last_error": null,
   "stage": "다음 조회 대기",
-  "stage_idle_sec": 3
+  "stage_idle_sec": 9
 }
