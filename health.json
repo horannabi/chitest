@@ -3,7 +3,7 @@
   "run_id": "49090838190",
   "run_event": "schedule",
   "started": "2026-12-13 18:07:56",
-  "last_seen": "2026-12-13 18:07:58",
+  "last_seen": "2026-12-13 18:08:59",
   "checks": 0,
   "gap_at_start_sec": 15,
   "prev_run": "49084651546",
@@ -13,5 +13,7 @@
     "tries": 0
   },
   "error_count": 0,
-  "last_error": null
+  "last_error": null,
+  "stage": "알림 재전송",
+  "stage_idle_sec": 4
 }
