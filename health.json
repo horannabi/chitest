@@ -3,7 +3,7 @@
   "run_id": "49090838190",
   "run_event": "schedule",
   "started": "2026-12-13 18:07:56",
-  "last_seen": "2026-12-13 19:46:47",
+  "last_seen": "2026-12-13 19:47:49",
   "checks": 0,
   "gap_at_start_sec": 15,
   "prev_run": "49084651546",
