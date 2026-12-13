@@ -3,14 +3,14 @@
   "run_id": "49049856478",
   "run_event": "schedule",
   "started": "2026-12-13 10:13:06",
-  "last_seen": "2026-12-13 12:12:14",
+  "last_seen": "2026-12-13 12:13:16",
   "checks": 0,
   "gap_at_start_sec": 9,
   "prev_run": "49043501258",
   "relay": {
-    "requested_at": null,
-    "ok": null,
-    "tries": 0
+    "requested_at": "2026-12-13 12:13:06",
+    "ok": true,
+    "tries": 1
   },
   "error_count": 0,
   "last_error": null,
