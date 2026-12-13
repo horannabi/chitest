@@ -3,7 +3,7 @@
   "run_id": "49138587276",
   "run_event": "workflow_dispatch",
   "started": "2026-12-14 02:09:43",
-  "last_seen": "2026-12-14 02:27:11",
+  "last_seen": "2026-12-14 02:28:12",
   "checks": 0,
   "gap_at_start_sec": 8,
   "prev_run": "49125823085",
@@ -15,5 +15,5 @@
   "error_count": 0,
   "last_error": null,
   "stage": "알림 재전송",
-  "stage_idle_sec": 0
+  "stage_idle_sec": 3
 }
