@@ -3,8 +3,8 @@
   "run_id": "49391711113",
   "run_event": "workflow_dispatch",
   "started": "2026-12-15 06:01:25",
-  "last_seen": "2026-12-15 06:06:36",
-  "checks": 30,
+  "last_seen": "2026-12-15 06:07:38",
+  "checks": 36,
   "gap_at_start_sec": 10,
   "prev_run": "49367161706",
   "relay": {
