@@ -1,6 +1,6 @@
 {
-  "target_date": "20261212",
-  "tg_offset": 246733031,
+  "target_date": "20261219",
+  "tg_offset": 246733032,
   "seatwatch": true,
   "health_off": false,
   "announced": "20261212",
@@ -66,5 +66,5 @@
   "ack_date": null,
   "ack_count": 0,
   "trace_until": null,
-  "updated_at": "2026-12-09 19:01:00 KST"
+  "updated_at": "2026-12-14 17:54:22 KST"
 }
