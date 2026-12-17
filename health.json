@@ -3,8 +3,8 @@
   "run_id": "50093330096",
   "run_event": "schedule",
   "started": "2026-12-18 00:50:14",
-  "last_seen": "2026-12-18 01:51:06",
-  "checks": 349,
+  "last_seen": "2026-12-18 01:52:08",
+  "checks": 355,
   "gap_at_start_sec": 13,
   "prev_run": "50091981527",
   "relay": {
