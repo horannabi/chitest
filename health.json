@@ -3,7 +3,7 @@
   "run_id": "50694282343",
   "run_event": "workflow_dispatch",
   "started": "2026-12-21 08:23:48",
-  "last_seen": "2026-12-21 09:12:15",
+  "last_seen": "2026-12-21 09:13:17",
   "checks": 0,
   "gap_at_start_sec": 26,
   "prev_run": "50681697887",
