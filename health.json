@@ -1,19 +1,17 @@
 {
   "status": "running",
-  "run_id": "51622644305",
-  "run_event": "workflow_dispatch",
-  "started": "2026-12-25 01:15:41",
-  "last_seen": "2026-12-25 01:31:11",
+  "run_id": "51625341488",
+  "run_event": "schedule",
+  "started": "2026-12-25 01:31:40",
+  "last_seen": "2026-12-25 01:31:43",
   "checks": 0,
-  "gap_at_start_sec": 27,
-  "prev_run": "51602380583",
+  "gap_at_start_sec": 17,
+  "prev_run": "51622644305",
   "relay": {
     "requested_at": null,
     "ok": null,
     "tries": 0
   },
   "error_count": 0,
-  "last_error": null,
-  "stage": "알림 재전송",
-  "stage_idle_sec": 3
+  "last_error": null
 }
