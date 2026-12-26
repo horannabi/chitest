@@ -3,14 +3,14 @@
   "run_id": "51943556719",
   "run_event": "workflow_dispatch",
   "started": "2026-12-26 20:50:59",
-  "last_seen": "2026-12-26 22:50:15",
+  "last_seen": "2026-12-26 22:51:16",
   "checks": 0,
   "gap_at_start_sec": 18,
   "prev_run": "51930541792",
   "relay": {
-    "requested_at": null,
-    "ok": null,
-    "tries": 0
+    "requested_at": "2026-12-26 22:51:03",
+    "ok": true,
+    "tries": 1
   },
   "error_count": 0,
   "last_error": null,
